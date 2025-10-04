@@ -1,0 +1,15 @@
+movie_name,review,sentiment,predicted_genre
+
+avengers,great action packed ,"Action, Adventure, Sci-Fi","Science Fiction, Action, Adventure"
+Black Panther,great picture,"Comedy, Drama","Action, Adventure, Science Fiction"
+
+inception,great energy packed ,"Action, Adventure, Sci-Fi","Action, Science Fiction, Adventure"
+phir hera pheri,too hilarious,Comedy,Comedy
+
+the godfather,great movie,"Animation, Action, Adventure","Drama, Crime"
+conjuring,most scary movie ever seen,"Horror, Thriller",Horror
+
+meri pyaari bindu,third grade movie,"Crime, Drama","Drama, Romance"
+joker,quite disturbing,"Crime, Drama, Thriller","Crime, Thriller, Drama"
+
+chak de india,great patrotism,"Animation, Action, Adventure",Drama
